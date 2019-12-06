@@ -1,4 +1,3 @@
-# Documentation WThermostatBeca
 ## Flashing of hardware
 * from original hardware state
 * from Tasmota
